@@ -1,0 +1,3 @@
+My branched file
+
+Adding a new line to this file
